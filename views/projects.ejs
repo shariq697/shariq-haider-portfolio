@@ -1,0 +1,298 @@
+
+<%- include('partials/header', {title:'Projects | Shariq Haider'}) %>
+
+<main id="main-content" class="container page-shell">
+  <section class="page-heading reveal">
+    <span class="eyebrow">SELECTED TECHNICAL WORK</span>
+    <h1>Selected <span>projects.</span></h1>
+    <p>A focused portfolio of technical work spanning full-stack development, cybersecurity, enterprise networking, databases, and application engineering.</p>
+  </section>
+
+  <section class="project-list">
+
+    <!-- GAMEZONE -->
+    <article class="project-detail featured-detail reveal" id="gamezone">
+      <div class="project-visual gamezone-visual">
+        <img class="project-image" src="/images/gamezone-project.jpg" alt="GameZone gaming discovery platform interface showcase">
+      </div>
+
+      <div class="project-detail-content">
+        <div class="project-meta">
+          <span>FULL-STACK DEVELOPMENT</span>
+          <span>· INDEPENDENT BUILD</span>
+        </div>
+
+        <h2>GameZone — Gaming Discovery Platform</h2>
+        <p class="project-lead">Developing GameZone as a full-stack gaming discovery platform inspired by modern digital game storefronts. The application brings together a server-rendered experience, cloud-hosted data, and an external games catalogue to create a scalable foundation for browsing titles across gaming platforms.</p>
+
+        <h4>Engineering &amp; development</h4>
+        <ul>
+          <li>Built the application with Node.js and Express, using EJS templates to render dynamic pages and keep interface components organized.</li>
+          <li>Designed the data layer with MongoDB and Mongoose, connecting the application to MongoDB Atlas for persistent cloud storage.</li>
+          <li>Integrated the RAWG API to retrieve and display 200+ game listings, expanding the catalogue and improving game discovery.</li>
+          <li>Developed catalogue seeding and synchronization workflows to manage 100+ game records in MongoDB.</li>
+          <li>Structured the application to support continued development of game discovery, user preferences, and personal library features.</li>
+          <li>Deployed the application on Render and continue refining its functionality, architecture, and user experience.</li>
+        </ul>
+
+        <div class="project-stack">
+          <span class="project-image-label">GAMEZONE · FULL-STACK GAMING PLATFORM</span>
+          <div class="skill-tags">
+            <span>Node.js</span>
+            <span>Express</span>
+            <span>EJS</span>
+            <span>MongoDB Atlas</span>
+            <span>Mongoose</span>
+            <span>RAWG API</span>
+            <span>JavaScript</span>
+            <span>Render</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- PHISHING DETECTION -->
+    <article class="project-detail reveal" id="phishing-detection">
+      <div class="project-visual phishing-visual">
+        <img class="project-image" src="/images/phishing-detection-banner.png" alt="Cybersecurity illustration for machine-learning phishing website detection">
+      </div>
+
+      <div class="project-detail-content">
+        <div class="project-meta">
+          <span>CYBERSECURITY</span>
+          <span>· MACHINE LEARNING</span>
+        </div>
+
+        <h2>Phishing Website Detection Using Machine Learning</h2>
+        <p class="project-lead">Developed a machine-learning classification project to identify potentially malicious websites from legitimate ones. The work applies data-driven analysis to a practical web-security problem, using website characteristics to support automated phishing assessment.</p>
+
+        <h4>Technical approach</h4>
+        <ul>
+          <li>Worked with a dataset containing more than 11,000 samples and over 30 website-related security features.</li>
+          <li>Prepared URL, HTTPS, and domain-related characteristics as inputs for phishing classification.</li>
+          <li>Implemented and compared Logistic Regression, Decision Tree, Random Forest, and Support Vector Machine models using Python and Scikit-learn.</li>
+          <li>Evaluated model performance with accuracy, precision, recall, and F1-score, using a confusion matrix to understand classification errors.</li>
+          <li>Achieved 96.9% accuracy with a Random Forest model during project evaluation.</li>
+          <li>Applied data preprocessing and feature analysis to prepare website attributes for machine-learning classification.</li>
+        </ul>
+
+        <div class="project-stack">
+          <span class="project-image-label">PHISHING DETECTION · MACHINE LEARNING</span>
+          <div class="skill-tags">
+            <span>Python</span>
+            <span>Scikit-learn</span>
+            <span>Random Forest</span>
+            <span>Logistic Regression</span>
+            <span>Decision Tree</span>
+            <span>SVM</span>
+            <span>Cybersecurity</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ENTERPRISE DUAL-STACK NETWORK -->
+    <article class="project-detail reveal" id="enterprise-network">
+      <div class="project-visual network-visual">
+        <img class="project-image" src="/images/Enterprise Dual-Stack Network Design.png" alt="Enterprise dual-stack network topology illustration">
+      </div>
+
+      <div class="project-detail-content">
+        <div class="project-meta">
+          <span>NETWORK ENGINEERING</span>
+          <span>· ENTERPRISE NETWORK DESIGN</span>
+        </div>
+
+        <h2>Enterprise Dual-Stack Network Design</h2>
+        <p class="project-lead">Designed and configured a multi-layer enterprise network environment using dual-stack IPv4 and IPv6 addressing and routing. The work emphasized reliable connectivity between network segments, route exchange across routing domains, and systematic verification of network behaviour.</p>
+
+        <h4>Technical implementation</h4>
+        <ul>
+          <li>Planned and applied IPv4 and IPv6 addressing across routed links and end-device network segments.</li>
+          <li>Configured and verified 15+ routing configurations using EIGRP Named Mode, OSPFv3 address families, and multiprotocol BGP.</li>
+          <li>Implemented route redistribution between EIGRP, OSPFv3, and BGP routing domains to enable the exchange of IPv4 and IPv6 routing information across the enterprise network.</li>
+          <li>Applied 20+ network configurations involving VRF segmentation, policy-based routing, VLANs, DHCP, and NAT/PAT within the enterprise topology.</li>
+          <li>Used Cisco IOS verification commands to inspect neighbour relationships, routing tables, interfaces, and end-to-end connectivity.</li>
+          <li>Troubleshot reachability and configuration issues by examining addressing, routing adjacencies, route advertisement, and forwarding behaviour.</li>
+        </ul>
+
+        <div class="project-stack">
+          <span class="project-image-label">DUAL-STACK NETWORK ARCHITECTURE</span>
+          <div class="skill-tags">
+            <span>IPv4 / IPv6</span>
+            <span>VLANs &amp; DHCP</span>
+            <span>EIGRP</span>
+            <span>OSPFv3</span>
+            <span>MP-BGP</span>
+            <span>VRF</span>
+            <span>PBR</span>
+            <span>NAT/PAT</span>
+            <span>Cisco IOS</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- CRYPTOMINE -->
+    <article class="project-detail reveal" id="cryptomine">
+      <div class="project-visual crypto-visual">
+        <img class="project-image" src="/images/Global Networking Security Hub.png" alt="CryptoMine enterprise network architecture illustration">
+      </div>
+
+      <div class="project-detail-content">
+        <div class="project-meta">
+          <span>NETWORK ENGINEERING</span>
+          <span>· NETWORK ARCHITECTURE</span>
+        </div>
+
+        <h2>CryptoMine — Enterprise Network System</h2>
+        <p class="project-lead">Designed a multi-site enterprise network architecture connecting branch locations across North America in Cisco Packet Tracer. The project focused on organizing network segments and enabling communication between locations through routing and switching technologies.</p>
+
+        <h4>Network implementation</h4>
+        <ul>
+          <li>Designed and simulated a multi-site enterprise network of 10+ branch locations across North America in Cisco Packet Tracer, supporting scalable communication, reliable connectivity, and centralized network management.</li>
+          <li>Configured BGP and OSPF dynamic routing protocols to support reliable communication and route exchange between network segments.</li>
+          <li>Implemented 20+ VLANs, configured inter-VLAN routing, and established core network services to strengthen network segmentation, optimize traffic flow, and improve connectivity.</li>
+          <li>Applied enterprise networking principles to improve network scalability, maintain structured connectivity between branch locations, and support reliable communication across the multi-site topology.</li>
+        </ul>
+
+        <div class="project-stack">
+          <span class="project-image-label">CRYPTOMINE · ENTERPRISE NETWORK SYSTEM</span>
+          <div class="skill-tags">
+            <span>Cisco Packet Tracer</span>
+            <span>Network Design</span>
+            <span>BGP</span>
+            <span>OSPF</span>
+            <span>VLANs</span>
+            <span>Inter-VLAN Routing</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- FIXFLOW -->
+    <article class="project-detail reveal" id="fixflow">
+      <div class="project-visual fixflow-visual">
+        <img class="project-image" src="/images/fixflow-project.jpg" alt="FixFlow service request management interface visual">
+      </div>
+
+      <div class="project-detail-content">
+        <div class="project-meta">
+          <span>DATABASE ENGINEERING</span>
+          <span>· SQL &amp; DATA MANAGEMENT</span>
+        </div>
+
+        <h2>FixFlow — Service Request Management System</h2>
+        <p class="project-lead">Designed a relational database solution to organize and track service requests through a centralized system. Focused on database structure, record relationships, and SQL operations to support consistent data management and retrieval.</p>
+
+        <h4>Database implementation</h4>
+        <ul>
+          <li>Designed and normalized a MySQL schema to manage 50+ service records, improving data integrity, request retrieval, and traceability throughout the service lifecycle, including status changes and history tracking.</li>
+          <li>Defined relationships between database tables using primary and foreign keys to maintain referential integrity, reduce data inconsistencies, and ensure reliable connections between service records.</li>
+          <li>Developed SQL queries and CRUD operations to create, retrieve, update, delete, and manage service-request records, supporting accurate data handling and efficient record maintenance.</li>
+          <li>Analyzed multi-source service request data using 20+ SQL queries to identify trends, investigate processing errors, and generate daily reports that helped operations prioritize corrective actions.</li>
+        </ul>
+
+        <div class="project-stack">
+          <span class="project-image-label">FIXFLOW · SERVICE REQUEST MANAGEMENT</span>
+          <div class="skill-tags">
+            <span>SQL</span>
+            <span>Relational Databases</span>
+            <span>Database Normalization</span>
+            <span>CRUD</span>
+            <span>Data Integrity</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- AI RESUME ANALYZER -->
+    <article class="project-detail reveal" id="ai-resume">
+      <div class="project-visual ai-visual">
+        <img class="project-image" src="/images/ai-resume-project.jpg" alt="AI resume analysis interface and feedback visual">
+      </div>
+
+      <div class="project-detail-content">
+        <div class="project-meta">
+          <span>FULL-STACK DEVELOPMENT</span>
+          <span>· AI-ASSISTED APPLICATION</span>
+        </div>
+
+        <h2>AI Resume Analyzer</h2>
+        <p class="project-lead">Developed a full-stack AI-powered resume analysis application that evaluates resume content and generates structured feedback using a large language model. The platform combines an interactive frontend with backend processing to provide insights into candidate qualifications and areas for improvement.</p>
+
+        <h4>Technical implementation</h4>
+        <ul>
+          <li>Built a full-stack AI application using React, Node.js, and Express.js to automate resume evaluation, analyze candidate qualifications, and deliver structured recommendations for 50+ resumes through an interactive user interface.</li>
+          <li>Integrated Groq LLM (Llama-3.1-8B) to generate ATS-style evaluations with 0–100 scores, strengths, weaknesses, and summaries; reviewed 200+ AI-generated responses for accuracy and quality.</li>
+          <li>Organized AI-generated evaluation results into a clear, user-friendly interface, highlighting resume strengths, weaknesses, and areas for improvement to support informed revisions.</li>
+          <li>Developed a REST API endpoint (/analyze) to receive and process resume text, coordinate AI analysis, and return structured JSON evaluation results to the frontend in real time.</li>
+        </ul>
+
+        <div class="project-stack">
+          <span class="project-image-label">AI RESUME ANALYZER</span>
+          <div class="skill-tags">
+            <span>React</span>
+            <span>Node.js</span>
+            <span>Express.js</span>
+            <span>Groq LLM</span>
+            <span>REST API</span>
+            <span>AI Concepts</span>
+            <span>Text Analysis</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- FIXIT -->
+    <article class="project-detail reveal" id="fixit">
+      <div class="project-visual fixit-visual">
+        <img class="project-image" src="/images/fixit-project.jpg" alt="FixIT service workflow application interface visual">
+      </div>
+
+      <div class="project-detail-content">
+        <div class="project-meta">
+          <span>APPLICATION DEVELOPMENT</span>
+          <span>· FULL-STACK DEVELOPMENT</span>
+        </div>
+
+        <h2>FixIT — Service Workflow Application</h2>
+        <p class="project-lead">Developed FixIT, a full-stack service management platform that streamlines service request tracking through secure authentication, centralized database management, integrated backend APIs, and an interactive Angular interface.</p>
+
+        <h4>Application Features &amp; Technology</h4>
+        <ul>
+          <li>Configured MongoDB Atlas and managed 30+ database records using Mongoose to support structured data management.</li>
+          <li>Developed registration and login APIs and configured CORS for frontend-backend communication.</li>
+          <li>Built the Angular application with registration, login, and ticket management pages.</li>
+          <li>Developed ticket API routes and an Angular service to manage 40+ service request records.</li>
+          <li>Implemented JWT middleware to protect ticket update and delete operations.</li>
+          <li>Created the AuthService, route guard, and HTTP interceptor to support authentication and protected navigation.</li>
+          <li>Developed the navigation bar and contributed global CSS for a consistent interface.</li>
+          <li>Deployed the Angular frontend and Node.js backend, making the application accessible through a live web environment.</li>
+        </ul>
+
+        <div class="project-stack">
+          <span class="project-image-label">FIXIT · SERVICE WORKFLOW APPLICATION</span>
+          <div class="skill-tags">
+            <span>Angular</span>
+            <span>Node.js</span>
+            <span>Express</span>
+            <span>MongoDB</span>
+            <span>Mongoose</span>
+            <span>JWT</span>
+            <span>Authentication</span>
+            <span>CSS</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+  </section>
+
+  <section class="project-footnote reveal">
+    <i class="fa-solid fa-circle-info"></i>
+    <p>Each project highlights a practical technical challenge, the tools and concepts applied, and the work completed. The portfolio distinguishes individual development from collaborative contributions while keeping the focus on skills and outcomes.</p>
+  </section>
+</main>
+
+<%- include('partials/footer') %>

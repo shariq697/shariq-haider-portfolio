@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#06142b"/><stop offset=".55" stop-color="#0a2140"/><stop offset="1" stop-color="#160f35"/></linearGradient>
+ <linearGradient id="cyan" x2="1"><stop stop-color="#25d9ef"/><stop offset="1" stop-color="#397bff"/></linearGradient>
+ <linearGradient id="violet" x2="1"><stop stop-color="#6d7cff"/><stop offset="1" stop-color="#b05cff"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1440" height="1080" fill="url(#bg)"/>
+<g opacity=".16" stroke="#4b91d5"><path d="M0 90H1440M0 180H1440M0 270H1440M0 360H1440M0 450H1440M0 540H1440M0 630H1440M0 720H1440M0 810H1440M0 900H1440M0 990H1440"/><path d="M90 0V1080M180 0V1080M270 0V1080M360 0V1080M450 0V1080M540 0V1080M630 0V1080M720 0V1080M810 0V1080M900 0V1080M990 0V1080M1080 0V1080M1170 0V1080M1260 0V1080M1350 0V1080"/></g>
+<circle cx="1180" cy="190" r="190" fill="#1b70d8" opacity=".15" filter="url(#glow)"/>
+<text x="82" y="105" fill="#52d7f4" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="7">CYBERSECURITY / MACHINE LEARNING</text>
+<text x="82" y="180" fill="#f4f8ff" font-family="Arial,sans-serif" font-size="52" font-weight="700">Phishing Detection Intelligence</text>
+<text x="84" y="222" fill="#9eb8d7" font-family="Arial,sans-serif" font-size="22">Website feature analysis · Classification · Threat assessment</text>
+<!-- main browser -->
+<rect x="76" y="285" width="820" height="650" rx="24" fill="#0b1930" stroke="#2a6da7" stroke-width="3"/>
+<path d="M76 330Q76 285 121 285H851Q896 285 896 330V365H76Z" fill="#12294a"/>
+<circle cx="115" cy="325" r="9" fill="#ff6d7e"/><circle cx="148" cy="325" r="9" fill="#ffc65c"/><circle cx="181" cy="325" r="9" fill="#3cdbab"/>
+<rect x="245" y="309" width="510" height="31" rx="15" fill="#081426" stroke="#25486e"/>
+<text x="270" y="331" fill="#8faac9" font-family="Arial,sans-serif" font-size="15">https://website-analysis.local</text>
+<text x="120" y="425" fill="#eaf4ff" font-family="Arial,sans-serif" font-size="30" font-weight="700">URL feature inspection</text>
+<text x="120" y="468" fill="#89a7c8" font-family="Arial,sans-serif" font-size="19">Extracted indicators used by the classifier</text>
+<g font-family="Arial,sans-serif">
+ <rect x="120" y="510" width="730" height="76" rx="13" fill="#102747" stroke="#24577f"/>
+ <text x="148" y="541" fill="#d9eaff" font-size="18" font-weight="700">URL length</text><text x="148" y="568" fill="#7fa3c7" font-size="15">Character count and structural patterns</text>
+ <rect x="120" y="605" width="730" height="76" rx="13" fill="#102747" stroke="#24577f"/>
+ <text x="148" y="636" fill="#d9eaff" font-size="18" font-weight="700">Domain &amp; hostname signals</text><text x="148" y="663" fill="#7fa3c7" font-size="15">Suspicious tokens, symbols and domain properties</text>
+ <rect x="120" y="700" width="730" height="76" rx="13" fill="#102747" stroke="#24577f"/>
+ <text x="148" y="731" fill="#d9eaff" font-size="18" font-weight="700">Security indicators</text><text x="148" y="758" fill="#7fa3c7" font-size="15">Feature patterns evaluated by the trained model</text>
+</g>
+<rect x="120" y="810" width="730" height="82" rx="14" fill="#0b2d38" stroke="#1c9b9c"/>
+<circle cx="164" cy="851" r="17" fill="#22d5b2"/><path d="M155 851l7 7 13-16" fill="none" stroke="#062c30" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="198" y="846" fill="#74f0d2" font-family="Arial,sans-serif" font-size="19" font-weight="700">MODEL CLASSIFICATION</text>
+<text x="198" y="873" fill="#b6d7df" font-family="Arial,sans-serif" font-size="16">Risk indicators summarized for review</text>
+<!-- right analytics panel -->
+<rect x="940" y="285" width="420" height="650" rx="24" fill="#0b1930" stroke="#344f91" stroke-width="3"/>
+<text x="984" y="355" fill="#eaf4ff" font-family="Arial,sans-serif" font-size="27" font-weight="700">Analysis overview</text>
+<text x="984" y="390" fill="#89a7c8" font-family="Arial,sans-serif" font-size="17">Illustrative model workflow</text>
+<circle cx="1150" cy="555" r="112" fill="none" stroke="#1c3556" stroke-width="25"/>
+<circle cx="1150" cy="555" r="112" fill="none" stroke="url(#cyan)" stroke-width="25" stroke-dasharray="490 704" stroke-linecap="round" transform="rotate(-90 1150 555)"/>
+<circle cx="1150" cy="555" r="78" fill="#102746"/>
+<path d="M1115 556l23 23 48-55" fill="none" stroke="#52dff0" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1150" y="720" text-anchor="middle" fill="#d9eaff" font-family="Arial,sans-serif" font-size="22" font-weight="700">Feature-based</text>
+<text x="1150" y="750" text-anchor="middle" fill="#8faac9" font-family="Arial,sans-serif" font-size="17">classification pipeline</text>
+<rect x="984" y="790" width="332" height="5" rx="3" fill="#1b3555"/><rect x="984" y="790" width="246" height="5" rx="3" fill="url(#cyan)"/>
+<text x="984" y="835" fill="#a7bfd9" font-family="Arial,sans-serif" font-size="16">Feature extraction</text>
+<text x="984" y="875" fill="#a7bfd9" font-family="Arial,sans-serif" font-size="16">Model evaluation</text>
+<rect x="984" y="895" width="332" height="5" rx="3" fill="#1b3555"/><rect x="984" y="895" width="278" height="5" rx="3" fill="url(#violet)"/>
+<text x="82" y="1015" fill="#6f91b8" font-family="Arial,sans-serif" font-size="16" letter-spacing="4">SHARIQ HAIDER  /  NETWORKING &amp; IT SECURITY</text>
+</svg>

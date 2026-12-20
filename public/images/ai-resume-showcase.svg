@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 1200 1000">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07132d"/><stop offset=".55" stop-color="#0b1740"/><stop offset="1" stop-color="#160d36"/></linearGradient>
+ <linearGradient id="accent" x2="1" y2="1"><stop stop-color="#19baff"/><stop offset="1" stop-color="#8b45ff"/></linearGradient>
+ <linearGradient id="panel" x2="0" y2="1"><stop stop-color="#142b57"/><stop offset="1" stop-color="#09152f"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="1000" fill="url(#bg)"/>
+<g opacity=".16" stroke="#238cff" stroke-width="2"><path d="M0 80H1200"/><path d="M0 160H1200"/><path d="M0 240H1200"/><path d="M0 320H1200"/><path d="M0 400H1200"/><path d="M0 480H1200"/><path d="M0 560H1200"/><path d="M0 640H1200"/><path d="M0 720H1200"/><path d="M0 800H1200"/><path d="M0 880H1200"/><path d="M0 960H1200"/><path d="M80 0V1000"/><path d="M160 0V1000"/><path d="M240 0V1000"/><path d="M320 0V1000"/><path d="M400 0V1000"/><path d="M480 0V1000"/><path d="M560 0V1000"/><path d="M640 0V1000"/><path d="M720 0V1000"/><path d="M800 0V1000"/><path d="M880 0V1000"/><path d="M960 0V1000"/><path d="M1040 0V1000"/><path d="M1120 0V1000"/></g>
+<circle cx="1040" cy="120" r="260" fill="#3154ff" opacity=".09"/><circle cx="120" cy="900" r="250" fill="#8c32ff" opacity=".1"/>
+<text x="76" y="105" fill="#74d9ff" font-family="Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="8">PROJECT SHOWCASE</text>
+<text x="76" y="190" fill="#f2f7ff" font-family="Arial,sans-serif" font-size="58" font-weight="700">AI Resume Analyzer</text>
+<text x="78" y="238" fill="#9bb6dc" font-family="Arial,sans-serif" font-size="26">Python  •  Resume text analysis  •  Structured feedback</text>
+<rect x="115" y="320" width="440" height="520" rx="24" fill="#f2f7ff"/><rect x="160" y="375" width="210" height="28" rx="8" fill="#1c4c8e"/><circle cx="210" cy="485" r="54" fill="#b8d9f7"/><path d="M140 625Q210 520 280 625V700H140Z" fill="#83b7e8"/><g fill="#7b9fc8"><rect x="315" y="455" width="190" height="14" rx="7"/><rect x="315" y="490" width="160" height="14" rx="7"/><rect x="155" y="745" width="350" height="12" rx="6"/></g>
+<rect x="620" y="360" width="460" height="420" rx="25" fill="url(#panel)" stroke="#2c7fd5" stroke-width="4"/><text x="675" y="430" fill="#e8f4ff" font-family="Arial" font-size="30" font-weight="700">RESUME REVIEW</text>
+<g fill="#1bbdff"><rect x="680" y="485" width="310" height="20" rx="10"/><rect x="680" y="555" width="260" height="20" rx="10"/><rect x="680" y="625" width="290" height="20" rx="10"/></g><g fill="#a8c4e6" font-family="Arial" font-size="22"><text x="680" y="470">Skills &amp; experience</text><text x="680" y="540">Content clarity</text><text x="680" y="610">Improvement feedback</text></g>
+<circle cx="965" cy="720" r="60" fill="#653cff"/><path d="M940 720l18 18 34-40" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round"/>
+<path d="M76 925H1124" stroke="url(#accent)" stroke-width="4" opacity=".9"/>
+<text x="78" y="966" fill="#80a9d5" font-family="Arial,sans-serif" font-size="18" letter-spacing="5">SHARIQ HAIDER  •  NETWORKING &amp; IT SECURITY</text>
+</svg>

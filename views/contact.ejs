@@ -1,0 +1,160 @@
+
+<%- include('partials/header', {title:'Contact | Shariq Haider'}) %>
+
+<main id="main-content" class="container page-shell contact-shell">
+
+  <section class="page-heading reveal">
+    <span class="eyebrow">LET’S CONNECT</span>
+    <h1>Start a <span>conversation.</span></h1>
+    <p>Have a question about a project, want to connect about technology, or have an opportunity to discuss? I’d be happy to hear from you.</p>
+  </section>
+
+  <section class="contact-layout reveal">
+
+    <div class="contact-copy">
+      <span class="eyebrow">CONTACT DETAILS</span>
+      <h2>Let’s make a good connection.</h2>
+      <p>Email is the best way to reach me. You can also explore my work on GitHub or connect with me on LinkedIn.</p>
+
+      <a class="contact-method" href="mailto:shariqhaider16@gmail.com">
+        <span class="contact-icon"><i class="fa-regular fa-envelope"></i></span>
+        <span><small>EMAIL</small><b>shariqhaider16@gmail.com</b></span>
+        <i class="fa-solid fa-arrow-up-right-from-square method-arrow"></i>
+      </a>
+
+      <a class="contact-method" href="https://github.com/shariq697" target="_blank" rel="noopener noreferrer">
+        <span class="contact-icon"><i class="fa-brands fa-github"></i></span>
+        <span><small>GITHUB</small><b>github.com/shariq697</b></span>
+        <i class="fa-solid fa-arrow-up-right-from-square method-arrow"></i>
+      </a>
+
+      <a class="contact-method" href="https://www.linkedin.com/in/shariq-haider-25b126345/" target="_blank" rel="noopener noreferrer">
+        <span class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></span>
+        <span><small>LINKEDIN</small><b>Connect professionally</b></span>
+        <i class="fa-solid fa-arrow-up-right-from-square method-arrow"></i>
+      </a>
+    </div>
+
+    <div class="contact-card">
+      <span class="eyebrow">SEND A MESSAGE</span>
+      <h2>What would you like to talk about?</h2>
+
+      <form id="contactForm" novalidate>
+
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" minlength="2" maxlength="80"
+          placeholder="Enter your name" autocomplete="name" required>
+
+        <label for="email">Your email</label>
+        <input id="email" name="email" type="email" maxlength="254"
+          placeholder="you@example.com" autocomplete="email" required>
+
+        <label for="message">Your message</label>
+        <textarea id="message" name="message" rows="5" minlength="10" maxlength="3000"
+          placeholder="Write your message..." required></textarea>
+
+        <!-- Hidden honeypot field for bots -->
+        <div class="honeypot-field" aria-hidden="true">
+          <label for="website">Leave this field empty</label>
+          <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+
+        <div class="cf-turnstile" data-sitekey="<%= turnstileSiteKey %>"></div>
+
+        <button class="btn-primary-glow" id="submitButton" type="submit">
+             Prepare email <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+        <p class="form-hint" id="formStatus" role="status" aria-live="polite">
+          Your information will be checked before Gmail opens. Nothing is sent automatically.
+        </p>
+
+      </form>
+    </div>
+
+  </section>
+
+</main>
+
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+
+
+<script>
+document.getElementById('contactForm').addEventListener('submit', async function(e) {
+  e.preventDefault();
+
+  const button = document.getElementById('submitButton');
+  const status = document.getElementById('formStatus');
+
+  const name = document.getElementById('name').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const message = document.getElementById('message').value.trim();
+  const website = document.getElementById('website').value;
+
+  status.textContent = '';
+
+  if (name.length < 2 || name.length > 80) {
+    status.textContent = 'Please enter a name between 2 and 80 characters.';
+    document.getElementById('name').focus();
+    return;
+  }
+
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) || email.length > 254) {
+    status.textContent = 'Please enter a valid email address.';
+    document.getElementById('email').focus();
+    return;
+  }
+
+  if (message.length < 10 || message.length > 3000) {
+    status.textContent = 'Your message must be between 10 and 3000 characters.';
+    document.getElementById('message').focus();
+    return;
+  }
+
+  const turnstileToken =
+    document.querySelector('[name="cf-turnstile-response"]')?.value;
+
+  if (!turnstileToken) {
+    status.textContent = 'Please complete the Cloudflare verification.';
+    return;
+  }
+
+  button.disabled = true;
+  status.textContent = 'Checking your information...';
+
+  try {
+    const response = await fetch('/contact/prepare', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({
+        name,
+        email,
+        message,
+        website,
+        turnstileToken
+      })
+    });
+
+    const result = await response.json();
+
+    if (!response.ok) {
+      throw new Error(result.error || 'Unable to prepare your email.');
+    }
+
+    status.textContent = 'Verification successful. Opening Gmail...';
+    window.location.href = result.composeUrl;
+
+  } catch (error) {
+    status.textContent = error.message || 'Something went wrong. Please try again.';
+    button.disabled = false;
+
+    if (window.turnstile) {
+      window.turnstile.reset();
+    }
+  }
+});
+</script>
+
+<%- include('partials/footer') %>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 1200 1000">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07132d"/><stop offset=".55" stop-color="#0b1740"/><stop offset="1" stop-color="#160d36"/></linearGradient>
+ <linearGradient id="accent" x2="1" y2="1"><stop stop-color="#19baff"/><stop offset="1" stop-color="#8b45ff"/></linearGradient>
+ <linearGradient id="panel" x2="0" y2="1"><stop stop-color="#142b57"/><stop offset="1" stop-color="#09152f"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="1000" fill="url(#bg)"/>
+<g opacity=".16" stroke="#238cff" stroke-width="2"><path d="M0 80H1200"/><path d="M0 160H1200"/><path d="M0 240H1200"/><path d="M0 320H1200"/><path d="M0 400H1200"/><path d="M0 480H1200"/><path d="M0 560H1200"/><path d="M0 640H1200"/><path d="M0 720H1200"/><path d="M0 800H1200"/><path d="M0 880H1200"/><path d="M0 960H1200"/><path d="M80 0V1000"/><path d="M160 0V1000"/><path d="M240 0V1000"/><path d="M320 0V1000"/><path d="M400 0V1000"/><path d="M480 0V1000"/><path d="M560 0V1000"/><path d="M640 0V1000"/><path d="M720 0V1000"/><path d="M800 0V1000"/><path d="M880 0V1000"/><path d="M960 0V1000"/><path d="M1040 0V1000"/><path d="M1120 0V1000"/></g>
+<circle cx="1040" cy="120" r="260" fill="#3154ff" opacity=".09"/><circle cx="120" cy="900" r="250" fill="#8c32ff" opacity=".1"/>
+<text x="76" y="105" fill="#74d9ff" font-family="Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="8">PROJECT SHOWCASE</text>
+<text x="76" y="190" fill="#f2f7ff" font-family="Arial,sans-serif" font-size="58" font-weight="700">CryptoMine</text>
+<text x="78" y="238" fill="#9bb6dc" font-family="Arial,sans-serif" font-size="26">Multi-site enterprise network  •  Cisco Packet Tracer</text>
+<g filter="url(#glow)"><rect x="110" y="330" width="980" height="490" rx="34" fill="url(#panel)" stroke="#245baf" stroke-width="4"/></g>
+<text x="160" y="405" fill="#9bb9e5" font-family="Arial" font-size="26">NETWORK MONITORING OVERVIEW</text>
+<g fill="#0d2b55" stroke="#28baff" stroke-width="4"><rect x="170" y="465" width="230" height="230" rx="20"/><rect x="485" y="465" width="230" height="230" rx="20"/><rect x="800" y="465" width="230" height="230" rx="20"/></g>
+<g fill="#31c4ff"><circle cx="285" cy="545" r="42"/><circle cx="600" cy="545" r="42"/><circle cx="915" cy="545" r="42"/></g>
+<g fill="#e8f4ff" font-family="Arial" font-size="27" font-weight="700" text-anchor="middle"><text x="285" y="640">SITE A</text><text x="600" y="640">CORE</text><text x="915" y="640">SITE B</text></g>
+<g stroke="#8a68ff" stroke-width="8" fill="none"><path d="M400 580H485M715 580H800"/></g>
+<g fill="#8db5df" font-family="Arial" font-size="22"><text x="170" y="755">Branch network</text><text x="485" y="755">Routing domain</text><text x="800" y="755">Branch network</text></g>
+<path d="M76 925H1124" stroke="url(#accent)" stroke-width="4" opacity=".9"/>
+<text x="78" y="966" fill="#80a9d5" font-family="Arial,sans-serif" font-size="18" letter-spacing="5">SHARIQ HAIDER  •  NETWORKING &amp; IT SECURITY</text>
+</svg>

@@ -1,0 +1,20 @@
+<footer class="site-footer">
+ <div class="container">
+  <div class="footer-main">
+   <div><a class="footer-brand" href="/"><span class="brand-mark">SH</span><span>Shariq Haider<small>NETWORKING · IT SECURITY</small></span></a><p class="footer-tagline">Curiosity into capability. Technology into practical solutions.</p></div>
+   <div class="footer-social">
+    <a href="mailto:shariqhaider16@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+    <a href="https://github.com/shariq697" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+    <a href="https://www.linkedin.com/in/shariq-haider-25b126345/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+   </div>
+  </div>
+  <div class="footer-bottom"><div class="footer-links"><a href="/">Home</a><a href="/about">About</a><a href="/projects">Projects</a><a href="/skills">Skills</a><a href="/contact">Contact</a></div><small>© <%= new Date().getFullYear() %> Shariq Haider. Designed and built with care.</small></div>
+ </div>
+</footer>
+<script src="/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+ document.querySelectorAll('.nav-link').forEach(a=>{if(a.getAttribute('href')===window.location.pathname)a.classList.add('active')});
+ const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target)}}),{threshold:.08});
+ document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body></html>
