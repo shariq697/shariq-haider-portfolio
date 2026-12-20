@@ -1,97 +1,96 @@
-🚀 Shariq Haider | Professional Technology Portfolio
+# 🚀 Shariq Haider | Professional Technology Portfolio
 
-Welcome to my professional portfolio! This website showcases my technical projects, skills, and experience across full-stack development, cybersecurity, enterprise networking, database management, and application development.
+Welcome to my professional technology portfolio!
 
-Built with modern web technologies, this portfolio highlights my technical growth, hands-on projects, and passion for solving real-world technology challenges.
+This website showcases my technical background, projects, skills, and interests across software development, cybersecurity, networking, and information technology.
 
-🌐 Live Website
+## 🌐 Live Portfolio
 
-🚀 Explore my portfolio: shariq-haider-portfolio.onrender.com
+[Visit My Portfolio](https://shariq-haider-portfolio.onrender.com/)
 
-🛠️ Built With
+## 📌 Portfolio Highlights
 
-🟢 Node.js – Server-side JavaScript runtime
+- Professional introduction and background
+- Seven selected technical projects
+- Technical skills and technologies
+- Responsive website design
+- Interactive navigation
+- Professional contact information
 
-⚡ Express.js – Web application framework
+## 🛠️ Technologies Used
 
-🎨 EJS – Dynamic page rendering
+**Backend**
+- Node.js
+- Express.js
 
-🧩 Bootstrap – Responsive layouts and components
+**Frontend**
+- EJS
+- HTML5
+- CSS3
+- JavaScript
 
-💻 Custom CSS – Modern styling and visual design
+**UI and Styling**
+- Bootstrap
+- Custom CSS
 
-🚀 Getting Started
+**Development Tools**
+- Visual Studio Code
+- Git
+- GitHub
 
-Follow these steps to run the portfolio locally on Windows.
+**Deployment**
+- Render
 
-Extract the ZIP file.
+## 🌐 Explore the Portfolio
 
-Open the Shariq-Haider-Professional-Portfolio-Final folder in VS Code.
+- 🏠 [Home](https://shariq-haider-portfolio.onrender.com/)
+- 👨‍💻 [About](https://shariq-haider-portfolio.onrender.com/about)
+- 🚀 [Projects](https://shariq-haider-portfolio.onrender.com/projects)
+- 🧠 [Skills](https://shariq-haider-portfolio.onrender.com/skills)
+- 📬 [Contact](https://shariq-haider-portfolio.onrender.com/contact)
 
-Open a terminal inside the project folder (the folder containing package.json).
+## 🚀 Featured Project Areas
 
-Install the dependencies:
+- 💻 Full-Stack Development
+- 🔐 Cybersecurity and IT Security
+- 🌐 Enterprise Networking
+- 🗄️ Database Management
+- ⚙️ Application Development
 
-npm.cmd install
+## ✨ Design and Functionality
 
-Start the application:
+- Responsive desktop, tablet, and mobile layouts
+- Modern interface and consistent styling
+- Interactive navigation and profile links
+- Dynamic page rendering with EJS and Express.js
+- Contact page with email integration
 
-npm.cmd start
+## 🎯 Professional Interests
 
-Open your browser and visit:
+As an Information Technology student specializing in **Networking and IT Security**, my interests include:
 
-http://localhost:3000
+- Network Administration and Infrastructure
+- Cybersecurity and System Security
+- IT Support and Troubleshooting
+- Cloud Computing
+- Software Development
 
-💡 Keep the terminal running while viewing the website. Press Ctrl + C to stop the server.
+## 📚 About This Portfolio
 
-🌐 Explore the Portfolio
+This portfolio represents my ongoing development as an IT professional through hands-on projects, technical learning, and practical experience.
 
-Page
+It provides a central place to explore my work, technical abilities, and professional interests.
 
-Description
+## 🤝 Let's Connect
 
-🏠 Home
+- 📧 **Email:** [shariqhaider16@gmail.com](mailto:shariqhaider16@gmail.com)
+- 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/shariq-haider-25b126345/)
+- 🐙 **GitHub:** [Explore my repositories](https://github.com/shariq697)
 
-Introduction and featured technical work
+---
 
-👨‍💻 About
+⭐ **Thank you for visiting my portfolio!**
 
-Professional background and career goals
+*Building skills, developing solutions, and growing through technology.*
 
-🚀 Projects
-
-Seven selected technical projects
-
-🧠 Skills
-
-Technical skills and professional learning
-
-📬 Contact
-
-Email and professional profile links
-
-📂 Featured Areas
-
-💻 Full-Stack Web Development
-
-🔐 Cybersecurity and IT Security
-
-🌐 Enterprise Networking
-
-🗄️ Database Management
-
-⚙️ Application Development
-
-🤝 Let's Connect
-
-I'm always interested in connecting with technology professionals, exploring opportunities, and learning about new projects.
-
-📧 Email: shariqhaider16@gmail.com
-
-🐙 GitHub: github.com/shariq697
-
-💼 LinkedIn: linkedin.com/in/shariq-haider-25b126345
-
-⭐ Thanks for visiting my portfolio!
-
-Designed to showcase my projects, technical abilities, and continuous growth in the technology field.
+🚀 [Visit My Live Portfolio](https://shariq-haider-portfolio.onrender.com/)
