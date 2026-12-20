@@ -1,42 +1,97 @@
-# Shariq Haider — Professional Portfolio
+🚀 Shariq Haider | Professional Technology Portfolio
 
-A responsive professional portfolio built with Node.js, Express, EJS, Bootstrap, and custom CSS. It presents selected technical work across full-stack development, cybersecurity, enterprise networking, databases, and application development.
+Welcome to my professional portfolio! This website showcases my technical projects, skills, and experience across full-stack development, cybersecurity, enterprise networking, database management, and application development.
 
-## Run locally (Windows PowerShell)
+Built with modern web technologies, this portfolio highlights my technical growth, hands-on projects, and passion for solving real-world technology challenges.
 
-1. Extract the ZIP file.
-2. Open the `Shariq-Haider-Professional-Portfolio-Final` folder in VS Code.
-3. Open a terminal in that folder — it should contain `package.json`.
-4. Install dependencies:
-   ```powershell
-   npm.cmd install
-   ```
-5. Start the website:
-   ```powershell
-   npm.cmd start
-   ```
-6. Open `http://localhost:3000` in your browser.
+🌐 Live Website
 
-Keep the terminal open while viewing the local website. Press `Ctrl + C` to stop the server.
+🚀 Explore my portfolio: shariq-haider-portfolio.onrender.com
 
-## Pages
+🛠️ Built With
 
-- `/` — Home and featured work
-- `/about` — Professional background and career focus
-- `/projects` — Seven selected technical projects
-- `/skills` — Technical skills and professional learning
-- `/contact` — Email, GitHub, LinkedIn, and a mailto-based contact form
+🟢 Node.js – Server-side JavaScript runtime
 
-## Contact and profiles
+⚡ Express.js – Web application framework
 
-- Email: shariqhaider16@gmail.com
-- GitHub: https://github.com/shariq697
-- LinkedIn: https://www.linkedin.com/in/shariq-haider-25b126345/
+🎨 EJS – Dynamic page rendering
 
-## Notes before publishing
+🧩 Bootstrap – Responsive layouts and components
 
-- The contact form opens the visitor’s email application; it does not send or store messages on a server.
-- The FixIT team repository link is intentionally not displayed.
-- The project descriptions distinguish collaborative contributions from independent work and avoid presenting coursework as paid company experience.
-- Confirm certification names, issuing organizations, and completion dates against the original credential records before publishing.
-- `localhost:3000` is only your local preview. Deploy the updated project to Render (or another host) before adding a public portfolio URL to LinkedIn.
+💻 Custom CSS – Modern styling and visual design
+
+🚀 Getting Started
+
+Follow these steps to run the portfolio locally on Windows.
+
+Extract the ZIP file.
+
+Open the Shariq-Haider-Professional-Portfolio-Final folder in VS Code.
+
+Open a terminal inside the project folder (the folder containing package.json).
+
+Install the dependencies:
+
+npm.cmd install
+
+Start the application:
+
+npm.cmd start
+
+Open your browser and visit:
+
+http://localhost:3000
+
+💡 Keep the terminal running while viewing the website. Press Ctrl + C to stop the server.
+
+🌐 Explore the Portfolio
+
+Page
+
+Description
+
+🏠 Home
+
+Introduction and featured technical work
+
+👨‍💻 About
+
+Professional background and career goals
+
+🚀 Projects
+
+Seven selected technical projects
+
+🧠 Skills
+
+Technical skills and professional learning
+
+📬 Contact
+
+Email and professional profile links
+
+📂 Featured Areas
+
+💻 Full-Stack Web Development
+
+🔐 Cybersecurity and IT Security
+
+🌐 Enterprise Networking
+
+🗄️ Database Management
+
+⚙️ Application Development
+
+🤝 Let's Connect
+
+I'm always interested in connecting with technology professionals, exploring opportunities, and learning about new projects.
+
+📧 Email: shariqhaider16@gmail.com
+
+🐙 GitHub: github.com/shariq697
+
+💼 LinkedIn: linkedin.com/in/shariq-haider-25b126345
+
+⭐ Thanks for visiting my portfolio!
+
+Designed to showcase my projects, technical abilities, and continuous growth in the technology field.
