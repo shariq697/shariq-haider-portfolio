@@ -13,6 +13,10 @@ router.get('/about', function(req, res) {
   res.render('about', { title: 'About' });
 });
 
+router.get('/experience', function(req, res) {
+  res.render('experience', { title: 'Professional Experience' });
+});
+
 router.get('/projects', function(req, res) {
   res.render('projects', { title: 'Projects' });
 });

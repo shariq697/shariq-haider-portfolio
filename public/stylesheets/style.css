@@ -585,3 +585,100 @@ a{transition:color .22s,background .22s,border-color .22s,transform .22s,box-sha
   clip-path: inset(50%);
   white-space: nowrap;
 }
+
+/* ========================================
+   EXPERIENCE — FINAL PROFESSIONAL POLISH
+======================================== */
+#main-content .experience-list .experience-project{display:block;position:relative;overflow:hidden;padding:0;max-width:960px;margin:0 auto 48px;border:1px solid #3d6f8c;border-radius:24px;background:radial-gradient(circle at 100% 100%,#1f3044,transparent 45%),linear-gradient(180deg,#12182c,#090d1c)}
+
+/* Picture: whole image */
+#main-content .experience-list .experience-project .experience-visual{position:relative;display:block;width:100%;height:auto;min-height:0;margin:0;padding:0;border:0}
+#main-content .experience-list .experience-project .experience-visual .project-image{position:relative!important;display:block;width:100%!important;height:auto!important;aspect-ratio:auto!important;object-fit:contain!important;-webkit-mask-image:none;mask-image:none;animation:none;transform:none}
+#main-content .experience-list .experience-project .experience-visual::before{content:"";position:absolute;inset:72% 0 0;z-index:1;width:auto;height:auto;opacity:1;background:linear-gradient(transparent,#0e1327)}
+#main-content .experience-list .experience-project .experience-visual::after{display:block;position:absolute;inset:18px 30px auto auto;z-index:2;background:none;opacity:1;font:700 clamp(44px,8vw,84px)/1 'Space Grotesk',sans-serif;color:transparent;-webkit-text-stroke:2px #8be9fd;text-shadow:0 0 22px #67e8f98c}
+#main-content #unio-tech .experience-visual::after{content:"01"}
+#main-content #tdsb .experience-visual::after{content:"02"}
+#main-content .experience-list .experience-image-label{display:none}
+
+/* Text */
+#main-content .experience-list .project-detail-content{position:relative;z-index:2;margin:-11% 0 0;padding:0 48px 40px}
+#main-content .experience-list .project-meta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
+#main-content .experience-list .project-meta span{padding:9px 16px;border-radius:999px;border:1px solid #3b5b8c;background:linear-gradient(90deg,#1d4ed8,#6d28d9);color:#fff;font-size:13px;font-weight:600}
+#main-content .experience-list h2{margin:0 0 16px;font-size:clamp(28px,4.5vw,42px);line-height:1.15;color:#fff}
+#main-content .experience-list .project-lead{max-width:none;color:#d5dbec;line-height:1.7}
+
+/* Stats */
+#main-content .experience-list .experience-metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin:24px 0;background:#2b3a66;border:1px solid #2b3a66;border-radius:14px;overflow:hidden}
+#main-content .experience-list .experience-metric{padding:16px 20px;background:#0f1730}
+#main-content .experience-list .experience-metric strong{display:block;font-size:32px;color:#67e8f9}
+#main-content .experience-list .experience-metric span{font-size:14px;color:#c3cbe0}
+
+/* Headings */
+#main-content .experience-list h4,#main-content .experience-list .project-image-label{display:flex;align-items:center;gap:16px;margin:28px 0 16px;font-size:20px;letter-spacing:0;text-transform:none;color:#67e8f9}
+#main-content .experience-list h4::after,#main-content .experience-list .project-image-label::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,#38bdf8,transparent)}
+#main-content .experience-list .project-image-label::before{display:none}
+
+/* Bullet cards */
+#main-content .experience-list .project-detail-content ul{display:flex;flex-direction:column;gap:16px;margin:0;padding:0;list-style:none;column-count:1}
+#main-content .experience-list .project-detail-content li{--c:#38bdf8;position:relative;display:block;margin:0;padding:20px 20px 20px 186px;min-height:100px;border:1px solid var(--c);border-radius:16px;background:linear-gradient(100deg,#18234a,#0d1329);color:#d5dbec;line-height:1.65}
+#main-content .experience-list .project-detail-content li::before{position:absolute;left:12px;top:50%;width:150px;height:auto;transform:translateY(-50%);background:none;box-shadow:none;white-space:pre;text-align:center;font-size:32px;font-weight:700;line-height:1.1;color:var(--c)}
+#main-content .experience-list .project-detail-content li:nth-child(2){--c:#a78bfa}
+#main-content .experience-list .project-detail-content li:nth-child(3){--c:#34d399}
+#main-content #unio-tech li:nth-child(1)::before{content:"25+\A sites"}
+#main-content #unio-tech li:nth-child(2)::before{content:"100+\A devices"}
+#main-content #unio-tech li:nth-child(3)::before{content:"50+\A servers"}
+#main-content #tdsb li:nth-child(1)::before{content:"500+\A users"}
+#main-content #tdsb li:nth-child(2)::before{content:"30%\A fewer"}
+#main-content #tdsb li:nth-child(3)::before{content:"25%\A faster"}
+
+/* Skill tags */
+#main-content .experience-list .project-stack{margin:0;padding:0;border:0}
+#main-content .experience-list .skill-tags{display:flex;flex-wrap:wrap;gap:12px}
+#main-content .experience-list .skill-tags span{--c:#38bdf8;display:inline-flex;align-items:center;gap:10px;padding:11px 18px;border:1px solid var(--c);border-radius:10px;background:#101a33;color:#fff;font-size:14px;font-weight:600}
+#main-content .experience-list .skill-tags span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c)}
+#main-content .experience-list .skill-tags span:nth-child(n+3){--c:#a78bfa}
+#main-content .experience-list .skill-tags span:nth-child(n+5){--c:#34d399}
+
+@media (max-width:700px){
+  #main-content .experience-list .project-detail-content{margin-top:0;padding:20px}
+  #main-content .experience-list .experience-metrics{grid-template-columns:repeat(2,1fr)}
+  #main-content .experience-list .project-detail-content li{padding:16px}
+  #main-content .experience-list .project-detail-content li::before{position:static;display:block;width:auto;transform:none;text-align:left;white-space:normal;margin-bottom:8px}
+}
+
+/* ===== Title and stat box update ===== */
+#main-content .experience-list .project-detail-content {
+  margin-top: 0;          /* stops the text overlapping the banner */
+  padding-top: 24px;
+}
+#main-content .experience-list h2 {
+  padding-left: 16px;
+  border-left: 4px solid #8b5cf6;
+  font-size: clamp(26px, 3.5vw, 34px);
+}
+#main-content .experience-list .experience-metric {
+  padding: 20px 10px;
+  text-align: center;
+}
+#main-content .experience-list .experience-metric span {
+  display: block;
+  margin-top: 4px;
+  font-size: 13px;
+  letter-spacing: .3px;
+}
+
+/* Purple side line on the stats box */
+#main-content .experience-list .experience-metrics {
+  border-left: 4px solid #8b5cf6;
+}
+
+/* TDSB tags: start a new row at Troubleshooting */
+#main-content #tdsb .skill-tags::before {
+  content: "";
+  order: 1;
+  flex-basis: 100%;
+  margin-top: -12px;
+}
+#main-content #tdsb .skill-tags span:nth-child(n+5) {
+  order: 2;
+}
